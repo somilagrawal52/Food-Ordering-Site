@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>online food order</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital@1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="foodphone.css" media="screen and (max-width: 1190px)">
+    <style>
+        body {
+            font-family: 'Libre Baskerville', serif;
+            margin: 0px;
+            padding: 0px;
+        }
+
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .navbar {
+            color: white;
+            /* position: relative; */
+            display: flex;
+            align-items: center;
+            position: fixed;
+            top: 0px;
+            width: 100%;
+            /* left: 0px; */
+        }
+
+        .logo {
+            padding: 12px;
+        }
+
+        .logo img {
+            /* margin: 23px; */
+            /* padding: 13px; */
+            height: 50px;
+            width: 50px;
+            border-radius: 44px;
+        }
+
+        #nav {
+            color: white;
+            /* padding: 5px; */
+            display: flex;
+            /* justify-content: space-between; */
+        }
+
+        #nav li {
+            /* margin-left: 3px; */
+            display: flex;
+            /* justify-content: space-between; */
+            list-style: none;
+        }
+
+        #nav li a {
+            color: white;
+            display: block;
+            padding: 10px 32px;
+            border-radius: 20px;
+            /* justify-content: space-between; */
+            text-decoration: none;
+            /* padding: 28px; */
+        }
+
+        .navbar::before {
+            content: "";
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            background-color: black;
+            height: 100%;
+            width: 100%;
+            z-index: -1;
+            opacity: .6;
+        }
+
+        #nav li a:hover {
+            color: white;
+            background-color: black;
+        }
+
+        #home {
+            color: white;
+            margin: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .h-primary {
+            font-size: 3rem;
+            padding: 23px;
+        }
+
+        .btn {
+            color: white;
+            border: 2px solid white;
+            background-color: #ba9999;
+            padding: 3px;
+            margin: 23px;
+            font-size: 1rem;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        #home {
+            height: 490px;
+        }
+
+        #home::before {
+            top: 0px;
+            left: 0px;
+            content: "";
+            position: absolute;
+            background: url(https://t3.ftcdn.net/jpg/00/85/17/22/240_F_85172263_BVbXITii6EjirIbojbScEttuJNyLJiMK.jpg) no-repeat center center/cover;
+            height: 533px;
+            width: 100%;
+            z-index: -1;
+            opacity: 0.8;
+        }
+
+        .box {
+            height: 250px;
+            padding: 23px;
+            border: 2px solid red;
+            border-radius: 15px;
+            background-color: #eae4dd;
+            margin: 8px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #services {
+            display: flex;
+            flex-direction: row;
+            /* flex-wrap: wrap; */
+            flex-direction: row;
+            margin: 10px;
+        }
+
+        .h-secondary {
+            font-size: 3rem;
+            margin-top: 1px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .box img {
+            width: 123px;
+            height: 123px;
+        }
+
+        .clients {
+            text-align: center;
+            justify-content: center;
+            display: flex;
+
+            flex-direction: column;
+            /* border: 2px solid black; */
+
+        }
+
+        .clients::before {
+            content: "";
+            position: absolute;
+            background: url(https://media.istockphoto.com/id/1020930592/photo/high-fiber-foods.jpg?s=612x612&w=0&k=20&c=eAEdnQfFs0EKuyzaGTDxSi7FWmv8vfB6hM7TRrIMWa8=) no-repeat center center/cover;
+            z-index: -1;
+            height: 353px;
+            width: 100%;
+            opacity: 0.7;
+        }
+
+        .clients-logo {
+            display: flex;
+        }
+
+        .clients-logo img {
+            display: flex;
+            margin: 50px;
+            height: 200px;
+            width: 200px;
+        }
+
+        .clients div {
+            display: flex;
+        }
+
+        #client {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .clients h1 {
+            font-size: 45px;
+        }
+
+        .contact {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .contact::before {
+            content: "";
+            background: url(https://media.istockphoto.com/id/1334575820/photo/business-woman-using-mobile-smartphone-on-global-network-connection-and-data-customer.jpg?s=612x612&w=0&k=20&c=R-4o_mZwyizgbPW5-cyOgkpTQE9wqLesEL_5CfuZ4T4=) no-repeat center center/cover;
+            height: 460px;
+            width: 100%;
+            position: absolute;
+            z-index: -1;
+            opacity: 0.6;
+
+        }
+
+        .contact h1 {
+            font-size: 45px;
+        }
+
+        .fill {
+            font-size: 25px;
+        }
+
+        .fill input {
+            font-size: 25px;
+            width: 570px;
+            border-radius: 10px;
+        }
+
+        #message {
+            font-size: 25px;
+            border-radius: 10px;
+        }
+
+        .button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 570px;
+            height: 28px;
+            background-color: red;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="https://t4.ftcdn.net/jpg/03/08/40/45/240_F_308404590_cKgzFkCSG93RG6ycBbQknhpr0y7pwmzP.jpg"
+                alt="myfood">
+        </div>
+        <ul id="nav">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+    </nav>
+    <section id="home">
+        <h1 class="h-primary">Welcome to my Website</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit dicta dolorem at.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <button class="btn">Order Now</button>
+    </section>
+    <section class="services">
+        <h1 class="h-secondary">Our Services</h1>
+        <div id="services">
+            <div class="box">
+                <img src="https://t3.ftcdn.net/jpg/03/07/65/18/240_F_307651812_yiydVwvUeeZlTCuUs4E2aqsUMUlwIo86.jpg"
+                    alt="error">
+                <h1>Food Ordering</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Debitis, error assumenda. Sunt ealaboriosam
+                    provident quis deserun</p>
+            </div>
+            <div class="box">
+                <img src="https://t3.ftcdn.net/jpg/03/07/19/54/240_F_307195472_LfH6pwt24dnGGV0sZTzMHkjrtDnPzVgA.jpg"
+                    alt="error">
+                <h1>Catering</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Debitis, error assumenda. Sunt ealaboriosam
+                    provident quis deserun</p>
+            </div>
+            <div class="box">
+                <img src="https://t4.ftcdn.net/jpg/04/29/81/81/240_F_429818115_FC8Yo1bGel4E8YXnLyA3HChkrGVU0h25.jpg"
+                    alt="error">
+                <h1>Bulk Ordering</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Debitis, error assumenda. Sunt ealaboriosam
+                    provident quis deserun</p>
+            </div>
+        </div>
+    </section>
+    <section class="clients">
+        <h1>Our Clients</h1>
+        <div id="client">
+            <div class="clients-logo"><img
+                    src="https://bitcoinist.com/wp-content/uploads/2016/03/Apple_logo_black.svg_.png" alt="error"></div>
+            <div class="clients-logo"><img
+                    src="https://logos-world.net/wp-content/uploads/2020/09/Skype-Logo-2005-2006.png" alt="error"></div>
+            <div class="clients-logo"><img
+                    src="https://lh5.googleusercontent.com/-Q6N-vTG04fI/TYpdRn-ArgI/AAAAAAAAMUI/Q9wAdNtXm-k/s1600/microsoft_logo20.gif"
+                    alt="error"></div>
+            <div class="clients-logo"><img
+                    src="https://nabiilahstore.com/wp-content/uploads/2020/11/kisspng-hewlett-packard-hp-elitebook-dell-laptop-logo-hp-logo-5b35a1dde1e6a4.1604552415302415019253-1536x1536.png"
+                    alt="error"></div>
+        </div>
+
+    </section>
+    <section class="contact">
+        <h1>Contact Us</h1>
+        <form action="#" class="fill">
+            <div>Name:</div><input type="text" placeholder="Enter Name">
+            <div>Email:</div> <input type="email" placeholder="Enter Email">
+            <div>Phone Number:</div><input type="number" placeholder="Enter Number">
+            <div>Message:</div><textarea name="message" id="message" cols="40" rows="5"
+                placeholder="Enter Message"></textarea>
+            <button class="button">send</button>
+        </form>
+    </section>
+</body>
+
+</html>
